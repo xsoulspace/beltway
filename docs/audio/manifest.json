@@ -1,4 +1,15 @@
 {
-  "note": "Optional Opus stems rendered offline with Lumina SFX. Empty: every recipe uses its deterministic procedural fallback. See docs/sound.md.",
-  "stems": []
+  "note": "Opus stems rendered offline with Lumina SFX v1.5.0. Any missing id falls back to a deterministic procedural buffer. See PROVENANCE.md.",
+  "stems": [
+    { "id": "thud", "url": "audio/thud.opus" },
+    { "id": "crack", "url": "audio/crack.opus" },
+    { "id": "debris", "url": "audio/debris.opus" },
+    { "id": "ring", "url": "audio/ring.opus" },
+    { "id": "shimmer", "url": "audio/shimmer.opus" },
+    { "id": "hiss", "url": "audio/hiss.opus" },
+    { "id": "fizz", "url": "audio/fizz.opus" },
+    { "id": "click", "url": "audio/click.opus" },
+    { "id": "engine", "url": "audio/engine.opus" },
+    { "id": "creak", "url": "audio/creak.opus" }
+  ]
 }
