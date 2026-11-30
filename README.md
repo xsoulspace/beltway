@@ -1,12 +1,12 @@
 # Beltway: Into the Endless Beyond
 
-> We don't know who we are, or where we came from. We explore to find out.
+> No win, no lose. The route keeps going.
 
 Beltway is a Newtonian drone-swarm game about an Ark crossing a borderless belt under several suns. You build the ship, send drones out to mine, guard, haul, survey and construct, and keep flying until the expedition ends as a wreck or a station. There is no win and no lose — what you leave behind stays on the route for the next run to find.
 
 Every picture and every second of film on this site is a frame the game actually rendered. No concept art is presented as gameplay.
 
-The game is still in development. There is no build to download yet — for now, the best way to take part is to follow along and join the community.
+The build is taking shape. The best way to take part is to follow along and join the community.
 
 ## Follow the expedition
 
