@@ -1,15 +1,20 @@
 {
-  "note": "Opus stems rendered offline with Lumina SFX v1.5.0. Any missing id falls back to a deterministic procedural buffer. See PROVENANCE.md.",
+  "note": "Opus stems rendered offline with Lumina SFX v1.5.0; AAC/m4a alternates encoded from the same Opus masters at 64 kbps with FFmpeg. Every render passed the Lumina remix QA gate (pass: true) and the levels audit (0 failures). Any id without an asset falls back to a deterministic procedural buffer. See PROVENANCE.md for sources, credits and checksums.",
   "stems": [
-    { "id": "thud", "url": "audio/thud.opus" },
-    { "id": "crack", "url": "audio/crack.opus" },
-    { "id": "debris", "url": "audio/debris.opus" },
-    { "id": "ring", "url": "audio/ring.opus" },
-    { "id": "shimmer", "url": "audio/shimmer.opus" },
-    { "id": "hiss", "url": "audio/hiss.opus" },
-    { "id": "fizz", "url": "audio/fizz.opus" },
-    { "id": "click", "url": "audio/click.opus" },
-    { "id": "engine", "url": "audio/engine.opus" },
-    { "id": "creak", "url": "audio/creak.opus" }
+    { "id": "thud", "url": "audio/thud.opus", "alternateUrl": "audio/thud.m4a" },
+    { "id": "crack", "url": "audio/crack.opus", "alternateUrl": "audio/crack.m4a" },
+    { "id": "debris", "url": "audio/debris.opus", "alternateUrl": "audio/debris.m4a" },
+    { "id": "ring", "url": "audio/ring.opus", "alternateUrl": "audio/ring.m4a" },
+    { "id": "shimmer", "url": "audio/shimmer.opus", "alternateUrl": "audio/shimmer.m4a" },
+    { "id": "hiss", "url": "audio/hiss.opus", "alternateUrl": "audio/hiss.m4a" },
+    { "id": "fizz", "url": "audio/fizz.opus", "alternateUrl": "audio/fizz.m4a" },
+    { "id": "click", "url": "audio/click.opus", "alternateUrl": "audio/click.m4a" },
+    { "id": "engine", "url": "audio/engine.opus", "alternateUrl": "audio/engine.m4a" },
+    { "id": "creak", "url": "audio/creak.opus", "alternateUrl": "audio/creak.m4a" },
+    { "id": "tap", "url": "audio/tap.opus", "alternateUrl": "audio/tap.m4a" },
+    { "id": "toggle", "url": "audio/toggle.opus", "alternateUrl": "audio/toggle.m4a" },
+    { "id": "confirm", "url": "audio/confirm.opus", "alternateUrl": "audio/confirm.m4a" },
+    { "id": "danger", "url": "audio/danger.opus", "alternateUrl": "audio/danger.m4a" },
+    { "id": "ambience", "url": "audio/ambience.opus", "alternateUrl": "audio/ambience.m4a" }
   ]
 }
