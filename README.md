@@ -1,33 +1,31 @@
-# Beltway landing site
+# Beltway: Into the Endless Beyond
 
-This repository holds only the **built** static landing site. The sources live in [Arenukvern/swarm](https://github.com/Arenukvern/swarm) under `src/landing/`.
+> We don't know who we are, or where we came from. We explore to find out.
 
-The site is served at **https://beltway.xsoulspace.dev** via GitHub Pages, deploying the `main` branch's `/docs` folder (GitHub Pages branch deployment only accepts `/` or `/docs` as the publish folder).
+Beltway is a Newtonian drone-swarm game about an Ark crossing a borderless belt under several suns. You build the ship, send drones out to mine, guard, haul, survey and construct, and keep flying until the expedition ends as a wreck or a station. There is no win and no lose — what you leave behind stays on the route for the next run to find.
 
-## Rebuild and publish
+Every picture and every second of film on this site is a frame the game actually rendered. No concept art is presented as gameplay.
 
-From the source repo (`~/xs/swarm`):
+The game is still in development. There is no build to download yet — for now, the best way to take part is to follow along and join the community.
 
-```bash
-npm run publish:landing
-```
+## Follow the expedition
 
-That builds with a root base, replaces the contents of `docs/` here, and writes `CNAME` and `.nojekyll`. Then commit and push this repo:
+- [Devlog and updates on itch.io](https://arenukvern.itch.io/beltway-into-the-endless-beyond)
+- [Discord](https://discord.com/invite/y54DpJwmAn)
+- [Telegram](https://t.me/xss_bieb)
+- [X / Twitter](https://x.com/antmalofeev)
+- [Studio on X](https://x.com/xsoulspace)
 
-```bash
-cd ~/xs/beltway
-git add docs README.md
-git commit -m "chore: publish landing build"
-git push
-```
+## In the game
 
-Pushing to `main` makes GitHub Pages pick up the new `docs/` contents automatically. There is no Actions workflow for this site — deployment is configured as **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main`, folder: `/docs`**.
+- Build your Ark from hull cells and bolted-on modules; repairs and retrofits are jobs your drones actually weld.
+- Four drone wings — Warden, Mule, Tender and Mender — work at true bearing and distance inside the ship's sensor horizon.
+- Four engine banks, no top speed: a long burn keeps adding speed, ever more slowly, and the faster you close on a rock the harder it hits.
+- Cross five biomes under different suns, read the same stone through spectral lenses, and keep the frames you like in Photo Mode.
+- Edit the expedition's own footage in the Cine editor, then share the held frame as a polaroid with the run's real range, hull trace and crew manifest.
 
-## One-time GitHub setup
+---
 
-1. Repo **Settings → Pages → Build and deployment → Source: Deploy from a branch**.
-2. Branch: `main`, folder: **`/docs`**. Save.
-3. **Settings → Pages → Custom domain**: `beltway.xsoulspace.dev`, then enable HTTPS.
-4. DNS for `xsoulspace.dev`: add a `CNAME` record `beltway` → `arenukvern.github.io`.
+Not final rendering / footage.
 
-`docs/CNAME` also carries the domain so the built artifact matches the configured custom domain.
+Stewarded & envisioned by human, programmed by AI.
