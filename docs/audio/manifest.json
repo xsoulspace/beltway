@@ -1,0 +1,4 @@
+{
+  "note": "Optional Opus stems rendered offline with Lumina SFX. Empty: every recipe uses its deterministic procedural fallback. See docs/sound.md.",
+  "stems": []
+}
