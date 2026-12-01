@@ -6,9 +6,9 @@ Beltway is a Newtonian drone-swarm game about an Ark crossing a borderless belt 
 
 Every picture and every second of film on this site is a frame the game actually rendered. No concept art is presented as gameplay.
 
-The build is taking shape. The best way to take part is to follow along and join the community.
+The build is taking shape. The best way to take part is to play the demo, join the community, and watch the devlog.
 
-## Follow the expedition
+## Take part
 
 - [Devlog and updates on itch.io](https://arenukvern.itch.io/beltway-into-the-endless-beyond)
 - [Discord](https://discord.com/invite/y54DpJwmAn)
